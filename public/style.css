@@ -1,0 +1,49 @@
+body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; text-align: center; }
+#app { width: 90%; max-width: 600px; background: white; padding: 20px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+#opciones { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+button { padding: 15px; border: none; border-radius: 8px; cursor: pointer; background: #007bff; color: white; font-weight: bold; }
+button:disabled { cursor: not-allowed; }
+.fila-ranking { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+#timer { font-size: 2rem; font-bold; color: #d9534f; }
+
+#pantalla-juego {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedor-foto {
+    width: 100%;
+    height: 350px; /* Altura fija para que la UI no salte */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f9fa;
+    border-radius: 12px;
+    margin: 15px 0;
+    overflow: hidden;
+    border: 2px dashed #ccc;
+}
+
+#foto-pregunta {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Mantiene la proporción sin deformar */
+}
+
+/* Estilo para las barras de ranking */
+.barra-bg {
+    flex-grow: 1;
+    background: #e9ecef;
+    height: 24px;
+    border-radius: 12px;
+    margin: 0 10px;
+    position: relative;
+}
+
+.barra-fg {
+    background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+    height: 100%;
+    border-radius: 12px;
+    transition: width 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}

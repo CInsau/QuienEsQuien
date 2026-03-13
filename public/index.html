@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Quién es quién? Baby Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <div id="app">
+        <section id="pantalla-login">
+            <h1>Team Building</h1>
+            <div id="avatar-preview"></div>
+            <input type="text" id="input-nombre" placeholder="Tu nombre...">
+            <button onclick="unirse()">Entrar</button>
+        </section>
+
+        <section id="pantalla-lobby" hidden>
+            <h2>Esperando jugadores...</h2>
+            <div id="lista-jugadores"></div>
+            <button id="btn-iniciar" hidden onclick="iniciarJuego()">Iniciar Partida</button>
+        </section>
+
+        <section id="pantalla-juego" hidden>
+            <div id="timer">30</div>
+            <img id="foto-pregunta" src="" alt="¿Quién es?">
+            <div id="opciones"></div>
+        </section>
+
+        <section id="pantalla-ranking" hidden>
+            <h2 id="titulo-ranking">Ranking</h2>
+            <div id="ranking-lista"></div>
+            <button id="btn-siguiente" hidden onclick="siguienteRonda()">Siguiente</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
